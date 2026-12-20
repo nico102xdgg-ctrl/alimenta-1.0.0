@@ -102,7 +102,7 @@ public final class ClientEvents {
         /** Oculta el cartel "Pulsa Mayus para bajar" mientras estas sentado en la silla. */
         @SubscribeEvent
         public static void onOverlayPre(RenderGuiOverlayEvent.Pre event) {
-            if (event.getOverlay() != VanillaGuiOverlay.OVERLAY_MESSAGE.type()) {
+            if (event.getOverlay() != VanillaGuiOverlay.RECORD_OVERLAY.type()) {
                 return;
             }
             var player = Minecraft.getInstance().player;
