@@ -1,0 +1,7 @@
+{
+	"comment": "Vacio a proposito: lo dibuja GeckoLib (igual que la silla). Solo da la textura de particulas.",
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "geko_alimentabestia:block/canas_box"
+	}
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "geko.alimentabestia.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "geko_alimentabestia.refmap.json",
+  "client": [
+    "KeyboardHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

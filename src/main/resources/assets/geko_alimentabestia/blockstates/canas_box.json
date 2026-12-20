@@ -1,0 +1,16 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "geko_alimentabestia:block/canas_box"
+		},
+		"facing=south": {
+			"model": "geko_alimentabestia:block/canas_box"
+		},
+		"facing=west": {
+			"model": "geko_alimentabestia:block/canas_box"
+		},
+		"facing=east": {
+			"model": "geko_alimentabestia:block/canas_box"
+		}
+	}
+}
